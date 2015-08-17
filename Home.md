@@ -1,1 +1,3 @@
-Welcome to the ksmtp wiki!
+```perl
+Smtp smtp = smtpCreate( KSMTP_USE_TLS );
+```
