@@ -1,3 +1,1 @@
-```perl
-Smtp smtp = smtpCreate( KSMTP_USE_TLS );
-```
+Nothing here...
